@@ -167,7 +167,7 @@ Conversion is done by [FFmpeg](https://ffmpeg.org), an unmodified build under th
 - **Signed updates:** every release has `ZLM-Converter-Setup-<version>.exe.zlmsig`, an ECDSA P-256 signature (key `zlm-update-2026-01`, app id `ZLM.Converter`) over the setup's SHA-256. The in-app updater runs nothing without a valid signature and never installs an older version.
 - **Check a download yourself** in PowerShell; the result must equal the SHA-256 on the [release page](https://github.com/z3yim/ZLM-Converter/releases/latest):
   ```powershell
-  Get-FileHash .\ZLM-Converter-Setup-1.0.0.exe -Algorithm SHA256
+  Get-FileHash .\ZLM-Converter-Setup-0.0.0.exe -Algorithm SHA256
   ```
 - **No telemetry, no uploads:** the only network use is the update check and download, over HTTPS to GitHub.
 - **Report a vulnerability privately:** [security policy](https://github.com/z3yim/.github/blob/main/SECURITY.md).

@@ -1,0 +1,34 @@
+# When a release is published as the latest one, the README's download button and links move to its installer.
+name: README download links
+on:
+  release:
+    types: [released]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: readme-download
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      API: repos/${{ github.repository }}
+    steps:
+      - run: |
+          set -euo pipefail
+          tag=$(gh api "$API/releases/latest" --jq .tag_name)
+          [[ $tag =~ ^v([0-9]+\.[0-9]+\.[0-9]+)$ ]] || { echo "::error::unexpected tag"; exit 1; }
+          v=${BASH_REMATCH[1]}
+          # both the installer and its ZLM signature must be in the release
+          gh api "$API/releases/latest" --jq '.assets[].name' > assets
+          grep -Fxq "ZLM-Converter-Setup-$v.exe" assets
+          grep -Fxq "ZLM-Converter-Setup-$v.exe.zlmsig" assets
+          gh api "$API/contents/README.md" > file.json
+          jq -r .content file.json | base64 -d > old.md
+          sed -E "s#(ZLM-Converter-Setup-|Download_for_Windows-|/releases/download/v)[0-9]+\.[0-9]+\.[0-9]+#\1$v#g" old.md > new.md
+          if cmp -s old.md new.md; then echo "README already points to $v"; exit 0; fi
+          jq -n --arg m "README: download links for $v" --arg c "$(base64 -w0 new.md)" --arg s "$(jq -r .sha file.json)" '{message: $m, content: $c, sha: $s}' > put.json
+          gh api -X PUT "$API/contents/README.md" --input put.json --jq .commit.html_url
