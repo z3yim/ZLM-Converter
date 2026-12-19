@@ -16,7 +16,7 @@ FFmpeg برنامج حر: يمكنك إعادة توزيعه وتعديله وف
 
 نصوص التراخيص: يحتوي المجلد engine\licenses داخل مجلد ZLM Converter على رخصتي GNU LGPL وGPL الإصدار 3 وعلى النصوص والإشعارات الكاملة لكل مكتبة أدناه.
 
-الكود المصدري: يُتاح الكود المصدري الكامل المطابق لبرنامج FFmpeg وهذه المكتبات مع سكربتات البناء مجاناً لنسخة GitHub ونسخة Microsoft Store معاً في https://github.com/z3yim/ZLM-Converter/releases، في الملفات التي يبدأ اسمها بـ ffmpeg-source. والأصل هو FFmpeg commit c04ebf51dc وBtbN/FFmpeg-Builds commit 0b392d468c422feddf541738819e53fcc5a857c4.
+الكود المصدري: يُتاح الكود المصدري الكامل المطابق لبرنامج FFmpeg وهذه المكتبات مع سكربتات البناء مجاناً لنسخة GitHub ونسخة Microsoft Store معاً في <https://github.com/z3yim/ZLM-Converter/releases>، في الملفات التي يبدأ اسمها بـ ffmpeg-source. والأصل هو FFmpeg commit c04ebf51dc وBtbN/FFmpeg-Builds commit 0b392d468c422feddf541738819e53fcc5a857c4.
 
 المكتبات التي بداخل هذا البناء من FFmpeg:
 

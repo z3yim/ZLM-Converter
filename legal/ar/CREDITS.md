@@ -714,14 +714,14 @@ ZLM Converter مجاني: بلا سعر، وبلا إعلانات، وبلا ا�
 
 ### Alexandria (interface font, variable TTF) 5.100 (google/fonts main, checked 2026-12-19)‎
 - المؤلفون: The Alexandria Project Authors (Mohamed Gaber, Julieta Ulanovsky)‎
-- حقوق الملكية: Copyright 2022 The Alexandria Project Authors (https://github.com/Gue3bara/Alexandria)‎
+- حقوق الملكية: Copyright 2022 The Alexandria Project Authors (<https://github.com/Gue3bara/Alexandria>)‎
 - الترخيص: OFL-1.1‎ — ‎<https://openfontlicense.org/open-font-license-official-text/>‎
 - المشروع: ‎<https://github.com/Gue3bara/Alexandria>‎
 - في هذا التطبيق: مضمَّن في المثبِّت
 
 ### JetBrains Mono (numbers and paths font, variable TTF) 2.211 (google/fonts main, checked 2026-12-19)‎
 - المؤلفون: The JetBrains Mono Project Authors‎
-- حقوق الملكية: Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)‎
+- حقوق الملكية: Copyright 2020 The JetBrains Mono Project Authors (<https://github.com/JetBrains/JetBrainsMono>)‎
 - الترخيص: OFL-1.1‎ — ‎<https://openfontlicense.org/open-font-license-official-text/>‎
 - المشروع: ‎<https://github.com/JetBrains/JetBrainsMono>‎
 - في هذا التطبيق: مضمَّن في المثبِّت
