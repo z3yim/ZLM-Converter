@@ -17,7 +17,7 @@ ZLM Software thanks the authors and developers of every project below. ZLM Softw
 
 ## Libraries and runtimes
 
-### Go runtime and standard library go1.27.4
+### Go runtime and standard library go1.27.5
 - Authors: The Go Authors
 - Copyright: Copyright 2009 The Go Authors
 - Licence: BSD-3-Clause — <https://go.dev/LICENSE>

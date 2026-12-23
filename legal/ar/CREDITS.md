@@ -17,7 +17,7 @@ ZLM Converter مجاني: بلا سعر، وبلا إعلانات، وبلا ا�
 
 ## المكتبات وبيئات التشغيل
 
-### Go runtime and standard library go1.27.4‎
+### Go runtime and standard library go1.27.5‎
 - المؤلفون: The Go Authors‎
 - حقوق الملكية: Copyright 2009 The Go Authors‎
 - الترخيص: BSD-3-Clause‎ — ‎<https://go.dev/LICENSE>‎

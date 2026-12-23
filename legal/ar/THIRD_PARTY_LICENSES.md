@@ -119,7 +119,7 @@ FFmpeg برنامج حر: يمكنك إعادة توزيعه وتعديله وف
 - GCC runtime libraries (libgcc, libstdc++, libgomp): GPL-3.0-or-later WITH GCC-exception-3.1. Copyright (C) 1987-2026 Free Software Foundation, Inc.
 - Rust standard library and the Rust packages of librsvg and rav1e: MIT, Apache-2.0, BSD, MPL-2.0 (see the list). Copyright the Rust project contributors and each package's authors
 
-## بيئة تشغيل Go ومكتبتها القياسية (go1.27.4)
+## بيئة تشغيل Go ومكتبتها القياسية (go1.27.5)
 المصدر: https://go.dev · الترخيص: BSD-3-Clause
 
 نص الترخيص الأصلي (يُعرض بالإنجليزية كما هو، لأن النص الأصلي هو الملزم):

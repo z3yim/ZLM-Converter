@@ -19,7 +19,7 @@
 
 </div>
 
-![ZLM Converter converting ten files](docs/screenshots/aurora-converting-en.png)
+![ZLM Converter converting ten files](docs/screenshots/halo-converting-en.png)
 
 ---
 
@@ -38,7 +38,7 @@ ZLM Converter turns audio files, and the sound of video files, into WAV, MP3 or 
 | Originals stay | Each result is saved beside the original as `ZLM_<name>`. Nothing is replaced: a taken name gets a number. |
 | Right-click menu | Select files or folders in Explorer, choose **ZLM Converter**, then a format. |
 | Many files at once | Progress, time left, cancel one or all, and a clear reason for any file that could not be converted. |
-| Three designs | Aurora Glass, Sonic Halo and Obsidian, each light and dark. Switch at any time, even during a conversion. |
+| Two designs | Sonic Halo and Obsidian, each light and dark. Switch at any time, even during a conversion. |
 | Arabic and English | Full right-to-left Arabic and English interface. |
 | Signed updates | Looks for updates once a day (you can turn this off). It installs only when you choose to, and only an update signed by ZLM Software. |
 
@@ -47,7 +47,7 @@ ZLM Converter turns audio files, and the sound of video files, into WAV, MP3 or 
 |---|---|
 | ![Sonic Halo](docs/screenshots/halo-home-en.png)<br>Sonic Halo | ![تصميم Sonic Halo](docs/screenshots/halo-ready-ar.png)<br>تصميم Sonic Halo |
 | ![Obsidian](docs/screenshots/obsidian-home-en.png)<br>Obsidian | ![تصميم Obsidian](docs/screenshots/obsidian-done-ar.png)<br>تصميم Obsidian |
-| ![Settings in Aurora Glass](docs/screenshots/settings-en.png)<br>Settings, Aurora Glass | ![الواجهة الرئيسية، تصميم Aurora Glass](docs/screenshots/aurora-home-ar.png)<br>الواجهة الرئيسية، تصميم Aurora Glass |
+| ![Settings in Sonic Halo](docs/screenshots/settings-en.png)<br>Settings, Sonic Halo | ![الواجهة الرئيسية، المظهر النهاري](docs/screenshots/halo-home-ar.png)<br>الواجهة الرئيسية، المظهر النهاري |
 | ![Quick window after a right-click](docs/screenshots/quick-en.png)<br>Quick window after a right-click | ![النافذة السريعة](docs/screenshots/quick-ar.png)<br>النافذة السريعة بعد كليك يمين |
 
 ### ⬇️ Install (new users)
@@ -109,7 +109,7 @@ Conversion is done by [FFmpeg](https://ffmpeg.org), an unmodified build under th
 | الأصل يبقى | تُحفظ كل نتيجة بجانب الأصل باسم يبدأ بـ `ZLM_`. لا يُستبدل أي ملف، والاسم المأخوذ يُضاف إليه رقم. |
 | قائمة كليك يمين | حدّد ملفات أو مجلدات في المستكشف، واختر **ZLM Converter** ثم الصيغة. |
 | ملفات كثيرة معاً | النسبة والوقت المتبقي، وإلغاء ملف واحد أو الكل، وسبب واضح لأي ملف تعذّر تحويله. |
-| ثلاثة تصاميم | تصاميم Aurora Glass وSonic Halo وObsidian، ولكل منها مظهر ليلي ونهاري. بدّل بينها في أي وقت، حتى أثناء التحويل. |
+| تصميمان | تصميما Sonic Halo وObsidian، ولكل منهما مظهر ليلي ونهاري. بدّل بينهما في أي وقت، حتى أثناء التحويل. |
 | عربي وإنجليزي | واجهة عربية كاملة من اليمين إلى اليسار وواجهة إنجليزية. |
 | تحديثات موقّعة | يبحث عن التحديثات مرة يومياً (ويمكنك إيقاف ذلك)، ولا يثبّت إلا باختيارك، ولا يقبل إلا تحديثاً موقّعاً من ZLM Software. |
 
