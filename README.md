@@ -13,7 +13,7 @@
 [![Windows](https://img.shields.io/badge/Windows-11_x64-0078D4?style=flat-square&logo=windows&logoColor=white)](#requirements)
 [![Updates](https://img.shields.io/badge/updates-signed_%2B_SHA--256-2EA44F?style=flat-square)](#security)
 
-[![Download](https://img.shields.io/badge/⬇_Download_for_Windows-1.0.0-0E7C86?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/z3yim/ZLM-Converter/releases/download/v1.0.0/ZLM-Converter-Setup-1.0.0.exe)
+[![Download](https://img.shields.io/badge/⬇_Download_for_Windows-1.0.2-0E7C86?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/z3yim/ZLM-Converter/releases/download/v1.0.2/ZLM-Converter-Setup-1.0.2.exe)
 
 [English](#english) · [العربية](#arabic) · [Security](#security)
 
@@ -51,7 +51,7 @@ ZLM Converter turns audio files, and the sound of video files, into WAV, MP3 or 
 | ![Quick window after a right-click](docs/screenshots/quick-en.png)<br>Quick window after a right-click | ![النافذة السريعة](docs/screenshots/quick-ar.png)<br>النافذة السريعة بعد كليك يمين |
 
 ### ⬇️ Install (new users)
-1. Download [ZLM-Converter-Setup-1.0.0.exe](https://github.com/z3yim/ZLM-Converter/releases/download/v1.0.0/ZLM-Converter-Setup-1.0.0.exe).
+1. Download [ZLM-Converter-Setup-1.0.2.exe](https://github.com/z3yim/ZLM-Converter/releases/download/v1.0.2/ZLM-Converter-Setup-1.0.2.exe).
 2. Run it and choose **Install**. It installs for your Windows account only and needs no administrator rights.
 3. Open ZLM Converter from the Start menu, or right-click files and choose **Show more options → ZLM Converter**.
 
@@ -117,7 +117,7 @@ Conversion is done by [FFmpeg](https://ffmpeg.org), an unmodified build under th
 الصور في جدول القسم الإنجليزي أعلاه، بالعربية والإنجليزية جنباً إلى جنب.
 
 ### ⬇️ التثبيت للمستخدم الجديد
-1. نزّل [ZLM-Converter-Setup-1.0.0.exe](https://github.com/z3yim/ZLM-Converter/releases/download/v1.0.0/ZLM-Converter-Setup-1.0.0.exe).
+1. نزّل [ZLM-Converter-Setup-1.0.2.exe](https://github.com/z3yim/ZLM-Converter/releases/download/v1.0.2/ZLM-Converter-Setup-1.0.2.exe).
 2. شغّله واختر **تثبيت**. يُثبَّت لحسابك في Windows فقط، ولا يحتاج صلاحيات المسؤول.
 3. افتح ZLM Converter من قائمة ابدأ، أو انقر بزر الفأرة الأيمن على الملفات واختر **إظهار المزيد من الخيارات ← ZLM Converter**.
 
@@ -167,7 +167,7 @@ Conversion is done by [FFmpeg](https://ffmpeg.org), an unmodified build under th
 - **Signed updates:** every release has `ZLM-Converter-Setup-<version>.exe.zlmsig`, an ECDSA P-256 signature (key `zlm-update-2026-01`, app id `ZLM.Converter`) over the setup's SHA-256. The in-app updater runs nothing without a valid signature and never installs an older version.
 - **Check a download yourself** in PowerShell; the result must equal the SHA-256 on the [release page](https://github.com/z3yim/ZLM-Converter/releases/latest):
   ```powershell
-  Get-FileHash .\ZLM-Converter-Setup-1.0.0.exe -Algorithm SHA256
+  Get-FileHash .\ZLM-Converter-Setup-1.0.2.exe -Algorithm SHA256
   ```
 - **No telemetry, no uploads:** the only network use is the update check and download, over HTTPS to GitHub.
 - **Report a vulnerability privately:** [security policy](https://github.com/z3yim/.github/blob/main/SECURITY.md).
