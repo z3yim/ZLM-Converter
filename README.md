@@ -14,6 +14,7 @@
 [![Updates](https://img.shields.io/badge/updates-signed_%2B_SHA--256-2EA44F?style=flat-square)](#security)
 
 [![Download](https://img.shields.io/badge/⬇_Download_for_Windows-1.0.2-0E7C86?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/z3yim/ZLM-Converter/releases/download/v1.0.2/ZLM-Converter-Setup-1.0.2.exe)
+[![Get it from Microsoft Store](https://img.shields.io/badge/⬇_Get_it_from-Microsoft_Store-0078D4?style=for-the-badge&logo=windows&logoColor=white)](https://apps.microsoft.com/detail/9MTPNP3563KF)
 
 [English](#english) · [العربية](#arabic) · [Security](#security)
 
@@ -62,7 +63,7 @@ ZLM Converter turns audio files, and the sound of video files, into WAV, MP3 or 
 ZLM Converter looks for a new version once a day when you open it, or when you press **Check now** in Settings. Press **Install** to download it. It runs only if its ZLM signature and SHA-256 match, keeps your settings and opens again. If anything fails, the previous version is restored. You can also run the new setup over the installed version.
 
 ### Two editions, one program
-| | GitHub | Microsoft Store |
+| | GitHub | [Microsoft Store](https://apps.microsoft.com/detail/9MTPNP3563KF) |
 |---|---|---|
 | Version, engine, features, designs | The same | The same |
 | Windows 11 right-click menu | Under **Show more options** | In the first menu |
@@ -127,7 +128,7 @@ Conversion is done by [FFmpeg](https://ffmpeg.org), an unmodified build under th
 يبحث ZLM Converter عن إصدار جديد مرة يومياً عند فتحه، أو عندما تضغط **تحقّق الآن** في الإعدادات. اضغط **تثبيت** لتنزيله. لا يعمل التحديث إلا إذا طابق توقيع ZLM وبصمة SHA-256، وتبقى إعداداتك ثم يُفتح التطبيق من جديد. وإذا فشل أي شيء عاد الإصدار السابق. ويمكنك أيضاً تشغيل المثبت الجديد فوق الإصدار المثبت.
 
 ### نسختان لبرنامج واحد
-| | GitHub | Microsoft Store |
+| | GitHub | [Microsoft Store](https://apps.microsoft.com/detail/9MTPNP3563KF) |
 |---|---|---|
 | الإصدار والمحرك والميزات والتصاميم | نفسها | نفسها |
 | قائمة كليك يمين في Windows 11 | ضمن **إظهار المزيد من الخيارات** | في القائمة الأولى |
